@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaamchor demos: clickable AI operations prototypes with invented data</title>
+<meta name="description" content="Clickable prototypes from Kaamchor: collections, dental clinic, hospital control towers, hostel management, panchayat scorecards, an OSINT watch floor and more. Invented data, open source.">
+<meta property="og:title" content="Kaamchor demos">
+<meta property="og:description" content="Clickable AI operations prototypes with invented data. Open source.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171819'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23f5f4f0' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<style>
+  :root { --bg:#f5f4f0; --surface:#ffffff; --text:#171819; --muted:#5b5d60; --border:#dedcd5; --accent:#2b5ce6; --radius:14px; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141516; --surface:#1d1f21; --text:#f2f1ec; --muted:#a3a5a8; --border:#323538; --accent:#7ea2ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--accent); }
+  header, main, footer { max-width:1120px; margin:0 auto; padding:0 20px; }
+  header { padding-top:56px; padding-bottom:24px; }
+  h1 { font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:clamp(30px,5vw,46px); line-height:1.1; margin:0 0 12px; }
+  .lede { color:var(--muted); max-width:720px; margin:0; font-size:18px; }
+  h2 { font-family:Georgia,serif; font-weight:400; font-size:26px; margin:48px 0 16px; }
+  .grid { display:grid; gap:20px; grid-template-columns:1fr; }
+  @media (min-width:640px) { .grid { grid-template-columns:1fr 1fr; } }
+  @media (min-width:1024px) { .grid { grid-template-columns:1fr 1fr 1fr; } }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; }
+  .shot { aspect-ratio:16/10; background:var(--border); display:block; overflow:hidden; min-height:0; }
+  .shot img { width:100%; height:100%; object-fit:cover; object-position:top left; display:block; }
+  .body { padding:16px 18px 18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  .sector { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+  .card h3 { margin:0; font-size:19px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; flex:1; }
+  .links { display:flex; gap:14px; font-size:15px; margin-top:6px; }
+  .links a { text-decoration:none; font-weight:600; }
+  .links a:hover { text-decoration:underline; }
+  .note { font-size:14px; color:var(--muted); }
+  .cta { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:24px; margin:56px 0 24px; }
+  .cta h2 { margin-top:0; }
+  footer { padding:24px 20px 56px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Clickable demos of AI in day-to-day operations</h1>
+  <p class="lede">Each one is a working prototype built for a real kind of business, with invented
+  data, so you can click through the whole workflow in your browser. Source code for every demo
+  is open.</p>
+</header>
+<main>
+  <h2>Demos</h2>
+  <div class="grid">
+    <article class="card">
+      <a class="shot" href="https://kaamchor-solutions.github.io/collections-dashboard-demo/"><img src="img/collections-dashboard-demo.png" alt="Ledgerline collections dashboard showing a ranked queue of overdue invoices" loading="lazy"></a>
+      <div class="body"><span class="sector">Agencies · receivables</span><h3>Ledgerline collections</h3>
+      <p>The phone, Excel, email and WhatsApp chase for unpaid invoices becomes one ranked "what needs attention now" queue.</p>
+      <div class="links"><a href="https://kaamchor-solutions.github.io/collections-dashboard-demo/">Open demo</a><a href="https://github.com/Kaamchor-Solutions/collections-dashboard-demo">Source</a></div></div>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://kaamchor-solutions.github.io/dental-clinic-dashboard-demo/"><img src="img/dental-clinic-dashboard-demo.png" alt="Clinic Desk dental clinic dashboard with the day's appointments" loading="lazy"></a>
+      <div class="body"><span class="sector">Healthcare · clinics</span><h3>Clinic Desk</h3>
+      <p>Front desk, doctor and owner screens for a two-chair dental practice: booking, records, AI-drafted notes. Has a guided walkthrough.</p>
+      <div class="links"><a href="https://kaamchor-solutions.github.io/dental-clinic-dashboard-demo/">Open demo</a><a href="https://github.com/Kaamchor-Solutions/dental-clinic-dashboard-demo">Source</a></div></div>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://kaamchor-solutions.github.io/hospital-control-tower-demos/"><img src="img/hospital-control-tower-demos.png" alt="Hospital consent control tower showing consent risks to resolve" loading="lazy"></a>
+      <div class="body"><span class="sector">Healthcare · hospitals</span><h3>Hospital control towers</h3>
+      <p>Three apps: informed-consent risk, discharge clearance with one doctor sign-off, and multilingual community outreach with referrals.</p>
+      <div class="links"><a href="https://kaamchor-solutions.github.io/hospital-control-tower-demos/">Open demos</a><a href="https://github.com/Kaamchor-Solutions/hospital-control-tower-demos">Source</a></div></div>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://kaamchor-solutions.github.io/hostel-management-demo/"><img src="img/hostel-management-demo.png" alt="HostelOS dashboard with attendance, food and complaints" loading="lazy"></a>
+      <div class="body"><span class="sector">Education · hostels</span><h3>HostelOS</h3>
+      <p>One dashboard for hostel attendance with a QR at the gate, food, complaints, yearly fees and public hostel reviews.</p>
+      <div class="links"><a href="https://kaamchor-solutions.github.io/hostel-management-demo/">Open demo</a><a href="https://github.com/Kaamchor-Solutions/hostel-management-demo">Source</a></div></div>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://kaamchor-solutions.github.io/panchayat-os-demo/"><img src="img/panchayat-os-demo.png" alt="PanchayatOS scorecard for a gaon panchayat" loading="lazy"></a>
+      <div class="body"><span class="sector">Local government</span><h3>PanchayatOS</h3>
+      <p>Where each panchayat stands on the Panchayat Advancement Index, and what to do next. Not an official system; illustrative data.</p>
+      <div class="links"><a href="https://kaamchor-solutions.github.io/panchayat-os-demo/">Open demo</a><a href="https://github.com/Kaamchor-Solutions/panchayat-os-demo">Source</a></div></div>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://kaamchor-solutions.github.io/osint-watch-floor-demo/"><img src="img/osint-watch-floor-demo.png" alt="Sovereign Watch OSINT watch floor with signals and an incident" loading="lazy"></a>
+      <div class="body"><span class="sector">Public sector · intelligence</span><h3>Sovereign Watch</h3>
+      <p>An open-source intelligence watch floor that takes an officer from cross-domain signals to an evidence-backed incident. Every feed is a fixture.</p>
+      <div class="links"><a href="https://kaamchor-solutions.github.io/osint-watch-floor-demo/">Open demo</a><a href="https://github.com/Kaamchor-Solutions/osint-watch-floor-demo">Source</a></div></div>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://kaamchor-solutions.github.io/tally-ledger-analytics/"><img src="img/tally-ledger-analytics.png" alt="Expense dashboard built from a Tally ledger export with flagged entries" loading="lazy"></a>
+      <div class="body"><span class="sector">SMEs · accounts</span><h3>Tally ledger analytics</h3>
+      <p>A year of Tally ledgers in, a single-file expense dashboard out, with duplicates, spikes and vendor concentration flagged for a person to check.</p>
+      <div class="links"><a href="https://kaamchor-solutions.github.io/tally-ledger-analytics/">Open sample</a><a href="https://github.com/Kaamchor-Solutions/tally-ledger-analytics">Source</a></div></div>
+    </article>
+  </div>
+
+  <h2>Larger projects</h2>
+  <div class="grid">
+    <article class="card">
+      <div class="body"><span class="sector">Any industry · operations</span><h3>Operations Intelligence Workbench</h3>
+      <p>Messages, files and records become evidence-backed cases. AI proposes, a person approves, the system enforces it and keeps the record.</p>
+      <div class="links"><a href="https://operations-intelligence-workbench.onrender.com/demo">Open demo</a><a href="https://github.com/shekibahmed/operations-intelligence-workbench">Source</a></div></div>
+    </article>
+    <article class="card">
+      <div class="body"><span class="sector">Retail · wholesale</span><h3>ChatterPilot</h3>
+      <p>WhatsApp order messages become drafts where every quantity and price cites the message it came from. Runs on your computer.</p>
+      <div class="links"><a href="https://github.com/shekibahmed/ChatterPilot#quick-start">Try it</a><a href="https://github.com/shekibahmed/ChatterPilot">Source</a></div></div>
+    </article>
+    <article class="card">
+      <div class="body"><span class="sector">Security · incident response</span><h3>TracePack IR</h3>
+      <p>A Windows triage collector and offline analyzer that turns an evidence package into a timeline and findings report.</p>
+      <div class="links"><a href="https://kaamchor-solutions.github.io/tracepack-ir/">Sample report</a><a href="https://github.com/Kaamchor-Solutions/tracepack-ir">Source</a></div></div>
+    </article>
+  </div>
+  <p class="note">All demo data is invented. None of these demos connect to a real system.</p>
+
+  <section class="cta">
+    <h2>Want one of these working on your own data?</h2>
+    <p>We connect the tools a business already uses to AI, with a person keeping the final say.
+    <a href="https://bekaamchor.com/contact?utm_source=github&amp;utm_medium=demos-hub">Book a free 30-minute call</a>,
+    read about <a href="https://bekaamchor.com/assessment?utm_source=github&amp;utm_medium=demos-hub">the Operations Assessment</a>,
+    or write to <a href="mailto:hello@bekaamchor.com">hello@bekaamchor.com</a>.</p>
+  </section>
+</main>
+<footer>
+  Built by <a href="https://bekaamchor.com/?utm_source=github&amp;utm_medium=demos-hub">Kaamchor</a> ·
+  <a href="https://github.com/Kaamchor-Solutions">All repositories</a> ·
+  <a href="https://github.com/Kaamchor-Solutions/protocol">The Kaamchor Protocol</a>
+</footer>
+</body>
+</html>
