@@ -10,7 +10,6 @@ filled with invented data. **Open the gallery: https://kaamchor-solutions.github
 | Hospital control towers | Hospitals | [open](https://kaamchor-solutions.github.io/hospital-control-tower-demos/) | [repo](https://github.com/Kaamchor-Solutions/hospital-control-tower-demos) |
 | HostelOS | Colleges, hostels | [open](https://kaamchor-solutions.github.io/hostel-management-demo/) | [repo](https://github.com/Kaamchor-Solutions/hostel-management-demo) |
 | PanchayatOS | Local government | [open](https://kaamchor-solutions.github.io/panchayat-os-demo/) | [repo](https://github.com/Kaamchor-Solutions/panchayat-os-demo) |
-| Sovereign Watch | Public sector | [open](https://kaamchor-solutions.github.io/osint-watch-floor-demo/) | [repo](https://github.com/Kaamchor-Solutions/osint-watch-floor-demo) |
 | Tally ledger analytics | SMEs, accounts | [sample](https://kaamchor-solutions.github.io/tally-ledger-analytics/) | [repo](https://github.com/Kaamchor-Solutions/tally-ledger-analytics) |
 | Operations Intelligence Workbench | Any industry | [open](https://operations-intelligence-workbench.onrender.com/demo) | [repo](https://github.com/shekibahmed/operations-intelligence-workbench) |
 | ChatterPilot | Retail, wholesale | [quick start](https://github.com/shekibahmed/ChatterPilot#quick-start) | [repo](https://github.com/shekibahmed/ChatterPilot) |
